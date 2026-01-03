@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --spacing-pContainer: 1320px;
+  --spacing-sContainer: 1620px;
+  --color-primary: #FA8C00;
+  --color-secondary: #007456;
+  --color-tertiary: #f2f8f7;
+  --color-txb: #ECEDEF;
+  --color-txp: #242B36;
+  --color-txs: #3B4759;
+  --font-Poppins: "Poppins", sans-serif; 
+}
