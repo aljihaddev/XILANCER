@@ -3,11 +3,19 @@
 @theme {
   --spacing-pContainer: 1320px;
   --spacing-sContainer: 1620px;
+  --spacing-xContainer: 1920px;
   --color-primary: #FA8C00;
   --color-secondary: #007456;
   --color-tertiary: #f2f8f7;
   --color-txb: #ECEDEF;
   --color-txp: #242B36;
   --color-txs: #3B4759;
-  --font-Poppins: "Poppins", sans-serif; 
+  --font-Poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
 }
+
+/* 
+
+shadow-[0px_30px_50px_0px_rgba(0,0,0,0.25)]
+
+ */

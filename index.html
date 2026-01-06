@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
     <!-- Google Fonts Link End -->
     <link rel="stylesheet" href="src/output.css">
@@ -17,7 +17,8 @@
 </head>
 
 <body>
-    <section id="headerPart" class="fixed top-0 left-0 w-full z-50">
+    <section id="headerPart"
+        class="border-b border-txb backdrop-blur-sm bg-linear-to-r from-[#0074551a] to-[#fa8e001a] fixed top-0 left-0 w-full z-50">
         <div class="max-w-sContainer mx-auto">
             <div class="header py-5 mx-2.5 flex justify-between items-center">
                 <picture class="duration-350 hover:scale-105">
@@ -25,22 +26,22 @@
                 </picture>
 
                 <ul class="flex gap-x-10">
-                    <li><a href="#"
+                    <li class="duration-250 hover:scale-110 hover:font-medium"><a href="#"
                             class="inline-block text-txp text-base font-Poppins font-normal duration-250 hover:text-primary relative before:duration-250 before:absolute before:bottom-0 before:left-0 before:w-0 before:h-0 before:content-[''] before:rounded-[3px] before:bg-primary hover:before:h-0.75 hover:before:w-full">Home
                             <i class="fa-solid fa-angle-down"></i></a></li>
-                    <li><a href="#"
+                    <li class="duration-250 hover:scale-110 hover:font-medium"><a href="#"
                             class="inline-block text-txp text-base font-Poppins font-normal duration-250 hover:text-primary relative before:duration-250 before:absolute before:bottom-0 before:left-0 before:w-0 before:h-0 before:content-[''] before:rounded-sm bofore:rounded-[3px] before:bg-primary hover:before:h-0.75 hover:before:w-full">Jobs
                             <i class="fa-solid fa-angle-down"></i></a></li>
-                    <li><a href="#"
+                    <li class="duration-250 hover:scale-110 hover:font-medium"><a href="#"
                             class="inline-block text-txp text-base font-Poppins font-normal duration-250 hover:text-primary relative before:duration-250 before:absolute before:bottom-0 before:left-0 before:w-0 before:h-0 before:content-[''] before:rounded-sm bofore:rounded-[3px] before:bg-primary hover:before:h-0.75 hover:before:w-full">Talents
                             <i class="fa-solid fa-angle-down"></i></a></li>
-                    <li><a href="#"
+                    <li class="duration-250 hover:scale-110 hover:font-medium"><a href="#"
                             class="inline-block text-txp text-base font-Poppins font-normal duration-250 hover:text-primary relative before:duration-250 before:absolute before:bottom-0 before:left-0 before:w-0 before:h-0 before:content-[''] before:rounded-sm bofore:rounded-[3px] before:bg-primary hover:before:h-0.75 hover:before:w-full">Subscripstions
                             <i class="fa-solid fa-angle-down"></i></a></li>
-                    <li><a href="#"
+                    <li class="duration-250 hover:scale-110 hover:font-medium"><a href="#"
                             class="inline-block text-txp text-base font-Poppins font-normal duration-250 hover:text-primary relative before:duration-250 before:absolute before:bottom-0 before:left-0 before:w-0 before:h-0 before:content-[''] before:rounded-sm bofore:rounded-[3px] before:bg-primary hover:before:h-0.75 hover:before:w-full">Pages
                             <i class="fa-solid fa-angle-down"></i></a></li>
-                    <li><a href="#"
+                    <li class="duration-250 hover:scale-110 hover:font-medium"><a href="#"
                             class="inline-block text-txp text-base font-Poppins font-normal duration-250 hover:text-primary relative before:duration-250 before:absolute before:bottom-0 before:left-0 before:w-0 before:h-0 before:content-[''] before:rounded-sm bofore:rounded-[3px] before:bg-primary hover:before:h-0.75 hover:before:w-full">Contact
                             <i class="fa-solid fa-angle-down"></i></a></li>
                 </ul>
@@ -75,6 +76,34 @@
                         <a href="#"
                             class="inline-block bg-secondary rounded-[10px] px-6 py-4 text-txb text-base font-Poppins font-medium border border-secondary duration-250 hover:scale-105 hover:bg-transparent hover:text-secondary">Find
                             talent</a>
+                    </div>
+
+                    <form action="#" method="post">
+                        <div
+                            class="bnrSearch flex justify-between items-center w-150 border border-[#C4C8CE] rounded-[10px] p-2.5 my-8">
+                            <input type="search" placeholder="Search by role, service, skill or keywords"
+                                class="w-[90%] text-base font-Poppins font-normal leading-6 outline-none">
+                            <i
+                                class="fa-solid fa-magnifying-glass text-2xl text-white bg-primary pt-3 pb-3 pl-3 pr-9 rounded-lg duration-250 hover:bg-secondary"></i>
+                        </div>
+                    </form>
+
+                    <div class="flex flex-wrap gap-4 w-[67%]">
+                        <a href="#"
+                            class="inline-block px-2 py-3 border border-[#677181] text-txs text-[14px] font-Poppins font-normal rounded-lg duration-250 hover:text-primary hover:border-primary">Design
+                            & Creative <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#"
+                            class="inline-block px-2 py-3 border border-[#677181] text-txs text-[14px] font-Poppins font-normal rounded-lg duration-250 hover:text-primary hover:border-primary">Website
+                            Development <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#"
+                            class="inline-block px-2 py-3 border border-[#677181] text-txs text-[14px] font-Poppins font-normal rounded-lg duration-250 hover:text-primary hover:border-primary">SEO
+                            <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#"
+                            class="inline-block px-2 py-3 border border-[#677181] text-txs text-[14px] font-Poppins font-normal rounded-lg duration-250 hover:text-primary hover:border-primary">Digital
+                            Marketing <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#"
+                            class="inline-block px-2 py-3 border border-[#677181] text-txs text-[14px] font-Poppins font-normal rounded-lg duration-250 hover:text-primary hover:border-primary">App
+                            Developer <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
 
@@ -116,16 +145,1475 @@
                         class="inline-block bg-secondary rounded-[10px] px-6 py-4 text-txb text-base font-Poppins font-medium border border-secondary duration-250 hover:scale-105 hover:bg-transparent hover:text-secondary">Browse
                         all categories</a>
                 </div>
+
+                <div class="ctgrCard flex justify-between items-center gap-x-2.5">
+                    <div
+                        class="one p-6 bg-white w-78 rounded-lg shadow-[0px_4px_25px_0px_rgba(0,0,0,0.15)] duration-1000 hover:scale-110 hover:-translate-y-10 hover:translate-x-20 hover:rotate-360 hover:bg-transparent hover:backdrop-blur-xs">
+                        <picture>
+                            <img src="assets/1.svg" alt="1.svg">
+                        </picture>
+
+                        <h3 class="text-[18px] text-txp font-Poppins font-medium leading-6.75 pt-3 pb-1.5">Website
+                            Development</h3>
+
+                        <p class="text-txp text-[14px] font-Poppins font-normal leading-5">Customer experience and
+                            account
+                            management jobs.</p>
+
+                        <p class="text-txp text-[14px] font-Poppins font-normal leading-5 pt-3">6 Jobs</p>
+                    </div>
+
+                    <div
+                        class="two p-6 bg-white w-78 rounded-lg shadow-[0px_4px_25px_0px_rgba(0,0,0,0.15)] duration-1000 hover:scale-110 hover:-translate-y-10 hover:translate-x-10 hover:rotate-x-360 hover:bg-transparent hover:backdrop-blur-xs">
+                        <picture>
+                            <img src="assets/2.svg" alt="2.svg">
+                        </picture>
+
+                        <h3 class="text-[18px] text-txp font-Poppins font-medium leading-6.75 pt-3 pb-1.5">Mobile App
+                            Development</h3>
+
+                        <p class="text-txp text-[14px] font-Poppins font-normal leading-5">Customer experience and
+                            account
+                            management jobs.</p>
+
+                        <p class="text-txp text-[14px] font-Poppins font-normal leading-5 pt-3">18 Jobs</p>
+                    </div>
+
+                    <div
+                        class="three p-6 bg-white w-78 rounded-lg shadow-[0px_4px_25px_0px_rgba(0,0,0,0.15)] duration-1000 hover:scale-110 hover:-translate-y-10 hover:-translate-x-10 hover:-rotate-y-360 hover:bg-transparent hover:backdrop-blur-xs">
+                        <picture>
+                            <img src="assets/3.svg" alt="3.svg">
+                        </picture>
+
+                        <h3 class="text-[18px] text-txp font-Poppins font-medium leading-6.75 pt-3 pb-1.5">Digital
+                            Marketing</h3>
+
+                        <p class="text-txp text-[14px] font-Poppins font-normal leading-5">Customer experience and
+                            account
+                            management jobs.</p>
+
+                        <p class="text-txp text-[14px] font-Poppins font-normal leading-5 pt-3">22 Jobs</p>
+                    </div>
+
+                    <div
+                        class="four p-6 bg-white w-78 rounded-lg shadow-[0px_4px_25px_0px_rgba(0,0,0,0.15)] duration-1000 hover:scale-110 hover:-translate-y-10 hover:-translate-x-20 hover:-rotate-360 hover:bg-transparent hover:backdrop-blur-xs">
+                        <picture>
+                            <img src="assets/4.svg" alt="4.svg">
+                        </picture>
+
+                        <h3 class="text-[18px] text-txp font-Poppins font-medium leading-6.75 pt-3 pb-1.5">Video Editing
+                        </h3>
+
+                        <p class="text-txp text-[14px] font-Poppins font-normal leading-5">Customer experience and
+                            account
+                            management jobs.</p>
+
+                        <p class="text-txp text-[14px] font-Poppins font-normal leading-5 pt-3">8 Jobs</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
     <!-- Catagories Part End -->
 
     <!-- Service Part Start -->
-    <section id="servicesPart">
-        <div class="services"></div>
+    <section id="servicesPart" class="bg-tertiary py-30">
+        <div class="max-w-pContainer mx-auto">
+            <div class="services">
+                <div class="top flex justify-between items-center pb-10">
+                    <h4 class="text-txp text-4xl font-Poppins font-medium">Popular Services</h4>
+                    <div class="gap-x-3">
+                        <p
+                            class="text-txp text-base font-Poppins font-medium bg-transparent border border-[#cfdfdc] rounded-lg inline-block py-2.5 px-4.5">
+                            Design & Creative</p>
+                        <p
+                            class="text-txp text-base font-Poppins font-medium bg-transparent border border-[#cfdfdc] rounded-lg inline-block py-2.5 px-4.5">
+                            Dev & IT</p>
+                        <p
+                            class="text-txp text-base font-Poppins font-medium bg-transparent border border-[#cfdfdc] rounded-lg inline-block py-2.5 px-4.5">
+                            Digital Marketing</p>
+                    </div>
+                </div>
+                <div class="srvcCard flex justify-between items-center flex-wrap gap-y-7.5">
+                    <div
+                        class="one w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:bg-transparent hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCard1.png" alt="SrvsCard1.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile1.png" alt="SrvsCardProfile1.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="two w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:bg-transparent hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCard2.png" alt="SrvsCard2.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile2.png" alt="SrvsCardProfile2.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="three w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:bg-transparent hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCard3.png" alt="SrvsCard3.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile3.png" alt="SrvsCardProfile3.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="four w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:bg-transparent hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCard4.png" alt="SrvsCard4.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile4.png" alt="SrvsCardProfile4.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="five w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:bg-transparent hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCard5.png" alt="SrvsCard5.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile5.png" alt="SrvsCardProfile5.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="six w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:bg-transparent hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCard6.png" alt="SrvsCard6.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile6.png" alt="SrvsCardProfile6.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center pt-10">
+                    <a href="#"
+                        class="inline-block bg-secondary text-white text-base font-Poppins font-medium leading-6 duration-250 px-4.5 py-2.5 hover:scale-110 hover:bg-transparent hover:text-secondary border border-secondary rounded-lg">All
+                        Services <i class="fa-solid fa-arrow-up rotate-45"></i></a>
+                </div>
+            </div>
+        </div>
     </section>
     <!-- Service Part End -->
+
+    <!-- Latest Job Part Start -->
+    <section id="latestJobPart">
+        <div class="max-w-pContainer mx-auto">
+            <div class="latestJob py-30">
+                <div class="pb-10">
+                    <h4 class="text-txp text-4xl font-medium font-Poppins leading-11">Latest Job</h4>
+                </div>
+
+                <div class="flex justify-between items-center">
+                    <div
+                        class="border border-[#e8e9ea] px-6 py-8 bg-tertiary rounded-2xl w-106 duration-250 hover:bg-[#0074551a]">
+                        <h3 class="text-txp text-[20px] font-Poppins font-medium leading-7">Logo Design for Business
+                            Loan
+                            Brokerage</h3>
+                        <span class="flex items-center gap-x-2.5 pt-2.5 pb-4">
+                            <p class="text-[#414E62] text-base font-normal font-Poppins leading-6">Jun 5, 2025
+                            <div class="h-1.5 w-1.5 bg-primary rounded-full"></div> <span
+                                class="text-txp text-base font-Poppins font-medium leading-6">MidLevel</span></p>
+                        </span>
+
+                        <span class="flex items-center gap-x-2.5">
+                            <p class="text-txp text-[20px] font-medium font-Poppins leading-7">$260
+                            <p
+                                class="bg-txb py-1.5 px-3.5 rounded-2xl text-txs tet-[14px] font-Poppins font-medium leading-5">
+                                Fixed</p> <span
+                                class="text-[#414E62] text-base font-Poppins font-normal leading-6">Posted 3 hours
+                                ago</span></p>
+                        </span>
+
+                        <p class="text-txs text-base font-normal font-Poppins leading-6 py-4">We are seeking a talent
+                            graphic designer to create a professional logo for Our....</p>
+
+                        <div class="flex flex-wrap items-center gap-2 pb-4">
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Business
+                                Card Design</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Graphic
+                                Design</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Graphic
+                                Design</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Adobe
+                                Illustrator</a>
+                        </div>
+
+                        <a href="#"
+                            class="inline-block text-secondary text-[14px] font-Poppins font-medium leading-5 border border-transparent rounded-2xl px-3.5 py-1.5 duration-250 hover:text-primary hover:border-primary">View
+                            More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <div
+                        class="border border-[#e8e9ea] px-6 py-8 bg-tertiary rounded-2xl w-106 duration-250 hover:bg-[#0074551a]">
+                        <h3 class="text-txp text-[20px] font-Poppins font-medium leading-7">Full-time professional
+                            Android and IOS app developer</h3>
+                        <span class="flex items-center gap-x-2.5 pt-2.5 pb-4">
+                            <p class="text-[#414E62] text-base font-normal font-Poppins leading-6">Jun 5, 2025
+                            <div class="h-1.5 w-1.5 bg-primary rounded-full"></div> <span
+                                class="text-txp text-base font-Poppins font-medium leading-6">MidLevel</span></p>
+                        </span>
+
+                        <span class="flex items-center gap-x-2.5">
+                            <p class="text-txp text-[20px] font-medium font-Poppins leading-7">$260
+                            <p
+                                class="bg-txb py-1.5 px-3.5 rounded-2xl text-txs tet-[14px] font-Poppins font-medium leading-5">
+                                Fixed</p> <span
+                                class="text-[#414E62] text-base font-Poppins font-normal leading-6">Posted 3 hours
+                                ago</span></p>
+                        </span>
+
+                        <p class="text-txs text-base font-normal font-Poppins leading-6 py-4">We are seeking a talent
+                            graphic designer to create a professional logo for Our....</p>
+
+                        <div class="flex flex-wrap items-center gap-2 pb-4">
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Firebase
+                                on Android</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">App
+                                Development</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Software
+                                Architecture</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Android</a>
+                        </div>
+
+                        <a href="#"
+                            class="inline-block text-secondary text-[14px] font-Poppins font-medium leading-5 border border-transparent rounded-2xl px-3.5 py-1.5 duration-250 hover:text-primary hover:border-primary">View
+                            More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <div
+                        class="border border-[#e8e9ea] px-6 py-8 bg-tertiary rounded-2xl w-106 duration-250 hover:bg-[#0074551a]">
+                        <h3 class="text-txp text-[20px] font-Poppins font-medium leading-7">Submit Proposals for My
+                            Agency
+                            (Focus on Writing)</h3>
+                        <span class="flex items-center gap-x-2.5 pt-2.5 pb-4">
+                            <p class="text-[#414E62] text-base font-normal font-Poppins leading-6">Jun 5, 2025
+                            <div class="h-1.5 w-1.5 bg-primary rounded-full"></div> <span
+                                class="text-txp text-base font-Poppins font-medium leading-6">MidLevel</span></p>
+                        </span>
+
+                        <span class="flex items-center gap-x-2.5">
+                            <p class="text-txp text-[20px] font-medium font-Poppins leading-7">$260
+                            <p
+                                class="bg-txb py-1.5 px-3.5 rounded-2xl text-txs tet-[14px] font-Poppins font-medium leading-5">
+                                Fixed</p> <span
+                                class="text-[#414E62] text-base font-Poppins font-normal leading-6">Posted 3 hours
+                                ago</span></p>
+                        </span>
+
+                        <p class="text-txs text-base font-normal font-Poppins leading-6 py-4">We are seeking a talent
+                            graphic designer to create a professional logo for Our....</p>
+
+                        <div class="flex flex-wrap items-center gap-2 pb-4">
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Technical
+                                Writing</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Article
+                                Writing</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Data
+                                Entry</a>
+
+                            <a href="#"
+                                class="inline-block px-3.5 py-1.5 rounded-2xl border border-[#c4c8ce] text-[#414E62] text-[14px] font-normal font-Poppins leading-5 duration-250 hover:text-primary hover:border-primary">Copy
+                                Writing</a>
+                        </div>
+
+                        <a href="#"
+                            class="inline-block text-secondary text-[14px] font-Poppins font-medium leading-5 border border-transparent rounded-2xl px-3.5 py-1.5 duration-250 hover:text-primary hover:border-primary">View
+                            More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Latest Job Part End -->
+
+    <!-- Information Part Start -->
+    <section id="informationPart">
+        <div class="max-w-xContainer mx-auto">
+            <div class="information">
+
+                <div class="max-w-pContainer mx-auto">
+                    <div class="relative">
+                        <div class="w-128.5 absolute z-40 left-0 top-54.5">
+                            <h4 class="text-txp text-[36px] font-Poppins font-medium leading-11 pb-10">All You Need
+                                to Hire The
+                                Best</h4>
+
+                            <div class="flex gap-x-3">
+                                <picture class="w-8 h-8">
+                                    <img src="assets/Verified-Icon.svg" alt="Verified-Icon.svg">
+                                </picture>
+                                <span class="gap-y-1">
+                                    <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75">Verified
+                                        Professionals</h3>
+                                    <p class="text-txs text-base font-Poppins font-normal leading-6">Work with
+                                        skilled
+                                        freelancers who pass quality checks and portfolio reviews.</p>
+                                </span>
+                            </div>
+
+                            <div class="flex gap-x-3 py-8">
+                                <picture class="w-8 h-8">
+                                    <img src="assets/Verified-Icon.svg" alt="Verified-Icon.svg">
+                                </picture>
+                                <span class="gap-y-1">
+                                    <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75">Verified
+                                        Professionals</h3>
+                                    <p class="text-txs text-base font-Poppins font-normal leading-6">Work with
+                                        skilled
+                                        freelancers who pass quality checks and portfolio reviews.</p>
+                                </span>
+                            </div>
+
+                            <div class="flex gap-x-3">
+                                <picture class="w-8 h-8">
+                                    <img src="assets/Verified-Icon.svg" alt="Verified-Icon.svg">
+                                </picture>
+                                <span class="gap-y-1">
+                                    <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75">Verified
+                                        Professionals</h3>
+                                    <p class="text-txs text-base font-Poppins font-normal leading-6">Work with
+                                        skilled
+                                        freelancers who pass quality checks and portfolio reviews.</p>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="absolute z-40 right-0 top-37.5">
+                            <picture>
+                                <img src="assets/1.jpg" alt="1.jpg">
+                            </picture>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-tertiary w-320.75 h-203.25">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Information Part End -->
+
+    <!-- Testimonial Part Start -->
+    <section id="testimonialPrt" class="bg-[url(../assets/TestimonialBG.svg)] bg-no-repeat bg-cover bg-center py-30">
+        <div class="max-w-pContainer mx-auto">
+            <div class="testimonial">
+                <h4 class="to-txp text-[36px] font-Poppins font-medium leading-11 text-center w-145.5 mx-auto pb-15">
+                    What Freelancer are Thinking About Us</h4>
+                <div class="flex flex-wrap justify-between gap-y-7.5">
+                    <div
+                        class="bg-white p-5 w-106 rounded-[20px] shadow-[0px_0px_50px_0px_rgba(0,0,0,0.2)] duration-250 hover:bg-transparent hover:backdrop-blur-xs hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCardProfile6.png" alt="SrvsCardProfile6.png" class="w-16 h-16 mx-auto">
+                        </picture>
+
+                        <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75 text-center pt-2 pb-0.5">
+                            Esther Howard</h3>
+
+                        <h3 class="text-[#414E62] text-[14px] font-Poppins font-normal leading-5 text-center">
+                            Professional Developer</h3>
+
+                        <p class="text-txp text-base font-Poppins font-normal leading-6 text-center py-6">Joining this
+                            marketplace changed my career. I can showcase my skills, connect with real clients, and get
+                            paid on time. It feels amazing to grow my freelance journey here.</p>
+
+                        <picture>
+                            <img src="assets/Quotation.svg" alt="Quotation.svg" class="w-10 h-10 mx-auto">
+                        </picture>
+                    </div>
+
+                    <div
+                        class="bg-white p-5 w-106 rounded-[20px] shadow-[0px_0px_50px_0px_rgba(0,0,0,0.2)] duration-250 hover:bg-transparent hover:backdrop-blur-xs hover:scale-105">
+                        <picture>
+                            <img src="assets/profile-img-2.png" alt="profile-img-2.png" class="w-16 h-16 mx-auto">
+                        </picture>
+
+                        <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75 text-center pt-2 pb-0.5">
+                            Jane Cooper</h3>
+
+                        <h3 class="text-[#414E62] text-[14px] font-Poppins font-normal leading-5 text-center">
+                            Product Designer</h3>
+
+                        <p class="text-txp text-base font-Poppins font-normal leading-6 text-center py-6">Joining this
+                            marketplace changed my career. I can showcase my skills, connect with real clients, and get
+                            paid on time. It feels amazing to grow my freelance journey here.</p>
+
+                        <picture>
+                            <img src="assets/Quotation.svg" alt="Quotation.svg" class="w-10 h-10 mx-auto">
+                        </picture>
+                    </div>
+
+                    <div
+                        class="bg-white p-5 w-106 rounded-[20px] shadow-[0px_0px_50px_0px_rgba(0,0,0,0.2)] duration-250 hover:bg-transparent hover:backdrop-blur-xs hover:scale-105">
+                        <picture>
+                            <img src="assets/profile-img-3.png" alt="profile-img-3.png" class="w-16 h-16 mx-auto">
+                        </picture>
+
+                        <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75 text-center pt-2 pb-0.5">
+                            Wade Warren</h3>
+
+                        <h3 class="text-[#414E62] text-[14px] font-Poppins font-normal leading-5 text-center">
+                            AI Services</h3>
+
+                        <p class="text-txp text-base font-Poppins font-normal leading-6 text-center py-6">Joining this
+                            marketplace changed my career. I can showcase my skills, connect with real clients, and get
+                            paid on time. It feels amazing to grow my freelance journey here.</p>
+
+                        <picture>
+                            <img src="assets/Quotation.svg" alt="Quotation.svg" class="w-10 h-10 mx-auto">
+                        </picture>
+                    </div>
+
+                    <div
+                        class="bg-white p-5 w-106 rounded-[20px] shadow-[0px_0px_50px_0px_rgba(0,0,0,0.2)] duration-250 hover:bg-transparent hover:backdrop-blur-xs hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCardProfile2.png" alt="SrvsCardProfile2.png" class="w-16 h-16 mx-auto">
+                        </picture>
+
+                        <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75 text-center pt-2 pb-0.5">
+                            Leslie Alexander</h3>
+
+                        <h3 class="text-[#414E62] text-[14px] font-Poppins font-normal leading-5 text-center">
+                            Digital Marketer</h3>
+
+                        <p class="text-txp text-base font-Poppins font-normal leading-6 text-center py-6">Joining this
+                            marketplace changed my career. I can showcase my skills, connect with real clients, and get
+                            paid on time. It feels amazing to grow my freelance journey here.</p>
+
+                        <picture>
+                            <img src="assets/Quotation.svg" alt="Quotation.svg" class="w-10 h-10 mx-auto">
+                        </picture>
+                    </div>
+
+                    <div
+                        class="bg-white p-5 w-106 rounded-[20px] shadow-[0px_0px_50px_0px_rgba(0,0,0,0.2)] duration-250 hover:bg-transparent hover:backdrop-blur-xs hover:scale-105">
+                        <picture>
+                            <img src="assets/profile-img-5.png" alt="profile-img-5.png" class="w-16 h-16 mx-auto">
+                        </picture>
+
+                        <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75 text-center pt-2 pb-0.5">
+                            Jacob Jones</h3>
+
+                        <h3 class="text-[#414E62] text-[14px] font-Poppins font-normal leading-5 text-center">
+                            Programmer</h3>
+
+                        <p class="text-txp text-base font-Poppins font-normal leading-6 text-center py-6">Joining this
+                            marketplace changed my career. I can showcase my skills, connect with real clients, and get
+                            paid on time. It feels amazing to grow my freelance journey here.</p>
+
+                        <picture>
+                            <img src="assets/Quotation.svg" alt="Quotation.svg" class="w-10 h-10 mx-auto">
+                        </picture>
+                    </div>
+
+                    <div
+                        class="bg-white p-5 w-106 rounded-[20px] shadow-[0px_0px_50px_0px_rgba(0,0,0,0.2)] duration-250 hover:bg-transparent hover:backdrop-blur-xs hover:scale-105">
+                        <picture>
+                            <img src="assets/SrvsCardProfile1.png" alt="SrvsCardProfile1.png" class="w-16 h-16 mx-auto">
+                        </picture>
+
+                        <h3 class="text-txp text-[18px] font-Poppins font-medium leading-6.75 text-center pt-2 pb-0.5">
+                            Robert Fox</h3>
+
+                        <h3 class="text-[#414E62] text-[14px] font-Poppins font-normal leading-5 text-center">
+                            Customer support</h3>
+
+                        <p class="text-txp text-base font-Poppins font-normal leading-6 text-center py-6">Joining this
+                            marketplace changed my career. I can showcase my skills, connect with real clients, and get
+                            paid on time. It feels amazing to grow my freelance journey here.</p>
+
+                        <picture>
+                            <img src="assets/Quotation.svg" alt="Quotation.svg" class="w-10 h-10 mx-auto">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonial Part End -->
+
+    <!-- App Download Part Start -->
+    <section id="appDownloadPart" class="py-30">
+        <div class="max-w-pContainer mx-auto">
+            <div class="appDownload flex justify-between items-center">
+                <div class="leftSide">
+                    <div class="relative"><img src="assets/dots.png" alt="dots.png" class="absolute"></div>
+
+                    <div class="relative">
+                        <picture>
+                            <img src="assets/Phone1.png" alt="" class="absolute left-95 -top-21.5">
+                        </picture>
+                    </div>
+
+                    <div class="w-162 py-16 px-6 bg-primary rounded-3xl">
+                        <div class="w-83.75">
+                            <h4 class="text-white text-2xl font-semibold font-Poppins leading-8">Download Xilancer
+                                Freelance
+                                Mobile App</h4>
+                            <p class="text-white text-[14px] font-normal font-Poppins leading-5 py-4">Download the
+                                Xilancer
+                                App and kickstart your first freelance project & Hire top talent</p>
+
+                            <div class="flex gap-x-4">
+                                <div class="bg-black inline-block p-2 rounded-md border-2 border-[#A6A6A6]">
+                                    <div class="flex items-center gap-x-2">
+                                        <picture>
+                                            <img src="assets/Apple.svg" alt="Apple.svg">
+                                        </picture>
+                                        <span>
+                                            <p class="text-white text-[9px] font-medium font-Poppins leading-2.25">
+                                                Download
+                                                on
+                                                the</p>
+                                            <p class="text-white font-Poppins font-medium texr-[18px leading-[100%]">App
+                                                Store
+                                            </p>
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="bg-black inline-block p-2 rounded-md border-2 border-[#A6A6A6]">
+                                    <div class="flex items-center gap-x-2">
+                                        <picture>
+                                            <img src="assets/Playstore.svg" alt="Playstore.svg">
+                                        </picture>
+                                        <span>
+                                            <p class="text-white text-[9px] font-medium font-Poppins leading-2.25">GET
+                                                IT ON
+                                            </p>
+                                            <p class="text-white font-Poppins font-medium texr-[18px leading-[100%]">
+                                                Google
+                                                Play
+                                            </p>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rightSide">
+                    <div class="relative"><img src="assets/dots.png" alt="dots.png" class="absolute"></div>
+
+                    <div class="relative">
+                        <picture>
+                            <img src="assets/Phone1.png" alt="Phone1.png" class="absolute left-95 -top-21.5">
+                        </picture>
+                    </div>
+
+                    <div class="left w-162 py-16 px-6 bg-secondary rounded-3xl">
+                        <div class="w-83.75">
+                            <h4 class="text-white text-2xl font-semibold font-Poppins leading-8">Download Xilancer
+                                Freelance
+                                Mobile App</h4>
+                            <p class="text-white text-[14px] font-normal font-Poppins leading-5 py-4">Download the
+                                Xilancer
+                                App and kickstart your first freelance project & Hire top talent</p>
+
+                            <div class="flex gap-x-4">
+                                <div class="bg-black inline-block p-2 rounded-md border-2 border-[#A6A6A6]">
+                                    <div class="flex items-center gap-x-2">
+                                        <picture>
+                                            <img src="assets/Apple.svg" alt="Apple.svg">
+                                        </picture>
+                                        <span>
+                                            <p class="text-white text-[9px] font-medium font-Poppins leading-2.25">
+                                                Download
+                                                on
+                                                the</p>
+                                            <p class="text-white font-Poppins font-medium texr-[18px leading-[100%]">App
+                                                Store
+                                            </p>
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="bg-black inline-block p-2 rounded-md border-2 border-[#A6A6A6]">
+                                    <div class="flex items-center gap-x-2">
+                                        <picture>
+                                            <img src="assets/Playstore.svg" alt="Playstore.svg">
+                                        </picture>
+                                        <span>
+                                            <p class="text-white text-[9px] font-medium font-Poppins leading-2.25">GET
+                                                IT ON
+                                            </p>
+                                            <p class="text-white font-Poppins font-medium texr-[18px leading-[100%]">
+                                                Google
+                                                Play
+                                            </p>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- App Download Part End -->
+
+    <!-- Trending Part Start -->
+    <section id="trendingPart" class="bg-[#F2F8F7] py-30">
+        <div class="max-w-pContainer mx-auto">
+            <div class="trending">
+                <h4 class="text-txp text-[36px] font-Poppins font-medium leading-11 pb-10">Trending Services</h4>
+
+                <div class="srvcCard flex justify-between items-center flex-wrap gap-y-7.5">
+                    <div
+                        class="w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:scale-105 hover:bg-transparent hover:-translate-y-3">
+                        <picture>
+                            <img src="assets/SrvsCard4.png" alt="SrvsCard4.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile4.png" alt="SrvsCardProfile4.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:scale-105 hover:bg-transparent hover:-translate-y-3">
+                        <picture>
+                            <img src="assets/SrvsCard5.png" alt="SrvsCard5.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile5.png" alt="SrvsCardProfile5.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="w-106 p-4 bg-white border border-[#dbdcdd] rounded-2xl duration-250 hover:scale-105 hover:bg-transparent hover:-translate-y-3">
+                        <picture>
+                            <img src="assets/SrvsCard6.png" alt="SrvsCard6.png">
+                        </picture>
+                        <p class="text-base text-[#414E62] font-normal font-Poppins leading-6 py-3">Design & Creative
+                        </p>
+                        <p class="text-txp text-xl font-Poppins font-medium leading-7">I will do professional figma
+                            design for website UI UX and mobile app desi....</p>
+                        <div class="py-3 flex items-center">
+                            <i class="fa-solid fa-star text-[#ffb219]"></i>
+                            <p class="text-txs text-base font-Poppins font-medium pl-0.5 pr-1">4.0</p>
+                            <p class="text-[#414E62] text-[14px] font-Poppins font-normal">(<span>3</span> Reviews)</p>
+                        </div>
+                        <div class="h-px w-full bg-[#e8e9ea]"></div>
+                        <div class="flex justify-between items-center pt-3">
+                            <div class="flex items-center">
+                                <picture class="h-9 w-9">
+                                    <img src="assets/SrvsCardProfile6.png" alt="SrvsCardProfile6.png">
+                                </picture>
+                                <p class="text-txp text-base font-Poppins font-medium leading-6 pl-2">Robert Bross</p>
+                            </div>
+                            <p class="text-[#414E62] text-[14px] font-normal font-Poppins leading-5">Starting at: <span
+                                    class="text-txp text-base font-semibold font-Poppins leading-6">$<span>29</span></span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Trending Part End -->
+
+    <!-- Pricing Plan Part Start -->
+    <section id="pricingPlanPart" class="py-30">
+        <div class="max-w-pContainer mx-auto">
+            <div class="pricingPlan">
+                <h4 class="text-txp text-[36px] font-medium font-Poppins leading-11 text-center pb-15">Choose Your Plan
+                </h4>
+
+                <div class="flex justify-between items-center gap-x-2.5">
+                    <div class="cardOne">
+                        <div
+                            class="p-6 border border-[#c4c8ce] w-106 rounded-xl duration-250 hover:scale-105 hover:bg-[rgba(0,116,85,0.1)] hover:-translate-y-3.75">
+                            <p class="text-txp text-[20px] font-Poppins font-medium leading-7.25">Free Plan</p>
+
+                            <p class="text-[#414E62] text-[28px] font-Poppins font-medium leading-9 pt-3 pb-4">$<span
+                                    class="text-txp text-[36px] font-semibold font-Poppins leading-11">0</span><span
+                                    class="text-[#414E62] text-base font-Poppins font-normal leading-6">/month</span>
+                            </p>
+
+                            <p class="text-[#414E62] text-base font-Poppins font-normal leading-6">For starting out
+                                teams
+                                building apps for many public & privet users</p>
+
+                            <button
+                                class="bg-secondary rounded-lg py-2.5 text-white w-full my-6 duration-250 hover:bg-primary"><a
+                                    href="#">Start Free
+                                    Trial</a></button>
+
+                            <p class="to-txp text-base font-Poppins font-medium leading-6">Marketplace Plan include:</p>
+
+                            <div class="space-y-4 pt-6">
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Get while register
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Must register as a
+                                        freelancer</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">One time get</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Use for job
+                                        proposal</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Totally Free</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Get only once</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">20 connects free
+                                        for job</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardTwo">
+                        <div
+                            class="p-6 border border-[#c4c8ce] w-106 rounded-xl duration-250 hover:scale-105 hover:bg-[rgba(0,116,85,0.1)] hover:-translate-y-3.75">
+                            <p class="text-txp text-[20px] font-Poppins font-medium leading-7.25">Business Plan</p>
+
+                            <p class="text-[#414E62] text-[28px] font-Poppins font-medium leading-9 pt-3 pb-4">$<span
+                                    class="text-txp text-[36px] font-semibold font-Poppins leading-11">49</span><span
+                                    class="text-[#414E62] text-base font-Poppins font-normal leading-6">/month</span>
+                            </p>
+
+                            <p class="text-[#414E62] text-base font-Poppins font-normal leading-6">For starting out
+                                teams
+                                building apps for many public & privet users</p>
+
+                            <button
+                                class="bg-secondary rounded-lg py-2.5 text-white w-full my-6 duration-250 hover:bg-primary"><a
+                                    href="#">Start Free
+                                    Trial</a></button>
+
+                            <p class="to-txp text-base font-Poppins font-medium leading-6">Marketplace Plan include:</p>
+
+                            <div class="space-y-4 pt-6">
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Get while register
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Flexible payment
+                                        options</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">One time get</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Premium customer
+                                        support 24/7</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Limited</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Supported</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">20 connects free
+                                        for job</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardThree">
+                        <div
+                            class="p-6 border border-[#c4c8ce] w-106 rounded-xl duration-250 hover:scale-105 hover:bg-[rgba(0,116,85,0.1)] hover:-translate-y-3.75">
+                            <p class="text-txp text-[20px] font-Poppins font-medium leading-7.25">Enterprise Plan</p>
+
+                            <p class="text-[#414E62] text-[28px] font-Poppins font-medium leading-9 pt-3 pb-4">$<span
+                                    class="text-txp text-[36px] font-semibold font-Poppins leading-11">126</span><span
+                                    class="text-[#414E62] text-base font-Poppins font-normal leading-6">/month</span>
+                            </p>
+
+                            <p class="text-[#414E62] text-base font-Poppins font-normal leading-6">For starting out
+                                teams
+                                building apps for many public & privet users</p>
+
+                            <button
+                                class="bg-secondary rounded-lg py-2.5 text-white w-full my-6 duration-250 hover:bg-primary"><a
+                                    href="#">Start Free
+                                    Trial</a></button>
+
+                            <p class="to-txp text-base font-Poppins font-medium leading-6">Marketplace Plan include:</p>
+
+                            <div class="space-y-4 pt-6">
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Monthly support</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Professional</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Healthy usecase</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Use for job
+                                        proposal</p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">New feature added
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">Get for long term
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-x-2">
+                                    <i class="fa-regular fa-circle-check text-primary text-[20px]"></i>
+                                    <p class="text-txs text-base font-normal font-Poppins leading-6">40 connects free
+                                        for job</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Pricing Plan Part End -->
+
+    <!-- Catagories Part Start -->
+    <section id="catagoriesPart" class="bg-tertiary py-30">
+        <div class="max-w-pContainer mx-auto">
+            <div class="catagories">
+
+                <div class="flex justify-between items-center pb-10">
+                    <h4 class="text-txp text-[36px] font-medium font-Poppins leading-11">Browse Service by Categories
+                    </h4>
+                    <a href="#"
+                        class="inline-block px-4.5 py-2.5 rounded-lg bg-secondary border border-secondary text-white font-Poppins text-base font-medium leading-6 duration-250 hover:bg-transparent hover:text-secondary hover:scale-105">View
+                        all Services <i class="fa-solid fa-arrow-right text-base -rotate-45"></i></a>
+                </div>
+
+                <div class="flex justify-between items-center gap-x-2.5">
+                    <div class="w-78 h-90 relative">
+                        <div class="absolute z-40 top-6 left-6">
+                            <p class="text-white text-base font-Poppins font-normal leading-6">8 Services</p>
+                            <h4 class="text-white text-[20px] font-Poppins font-medium leading-7">Web Development</h4>
+                        </div>
+                        <picture>
+                            <img src="assets/pc1.jpg" alt="pc1.jpg">
+                        </picture>
+                    </div>
+
+                    <div class="w-78 h-90 relative">
+                        <div class="absolute z-40 top-6 left-6">
+                            <p class="text-white text-base font-Poppins font-normal leading-6">12 Services</p>
+                            <h4 class="text-white text-[20px] font-Poppins font-medium leading-7">Content Writer</h4>
+                        </div>
+                        <picture>
+                            <img src="assets/pc2.jpg" alt="pc2.jpg">
+                        </picture>
+                    </div>
+
+                    <div class="w-78 h-90 relative">
+                        <div class="absolute z-40 top-6 left-6">
+                            <p class="text-white text-base font-Poppins font-normal leading-6">25 Services</p>
+                            <h4 class="text-white text-[20px] font-Poppins font-medium leading-7">Design & Creative</h4>
+                        </div>
+                        <picture>
+                            <img src="assets/pc3.jpg" alt="pc3.jpg">
+                        </picture>
+                    </div>
+
+                    <div class="w-78 h-90 relative">
+                        <div class="absolute z-40 top-6 left-6">
+                            <p class="text-white text-base font-Poppins font-normal leading-6">9 Services</p>
+                            <h4 class="text-white text-[20px] font-Poppins font-medium leading-7">SEO Expert</h4>
+                        </div>
+                        <picture>
+                            <img src="assets/pc4.jpg" alt="pc4.jpg">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Catagories Part End -->
+
+    <!-- TRF Part Start -->
+    <section id="trfPart" class="py-30">
+        <div class="max-w-pContainer mx-auto">
+            <div class="trf">
+
+                <div class="flex justify-between items-center pb-10">
+                    <h4 class="text-txp text-[36px] font-medium font-Poppins leading-11">Top Rated Freelancers</h4>
+                    <a href="#"
+                        class="inline-block px-4.5 py-2.5 rounded-lg bg-secondary border border-secondary text-white font-Poppins text-base font-medium leading-6 duration-250 hover:bg-transparent hover:text-secondary hover:scale-105">Browse
+                        all <i class="fa-solid fa-arrow-right text-base -rotate-45"></i></a>
+                </div>
+
+                <div class="flex justify-between items-center gap-x-2.5">
+                    <div
+                        class="w-106 border border-[#c4c8ce] rounded-xl p-8 space-y-6 duration-250 hover:bg-[rgba(250,142,0,0.03)] hover:scale-105 hover:-translate-y-2.5 shadow-[0px_30px_50px_0px_rgba(0,0,0,0.25)]">
+                        <div class="flex items-center gap-x-3">
+                            <picture>
+                                <img src="assets/profile-img-1.png" alt="profile-img-1.png" class="w-20 h-20">
+                            </picture>
+                            <div class="space-y-1.5">
+                                <div class="flex items-center gap-x-4">
+                                    <h4 class="text-txp text-[20px] font-Poppins font-medium leading-7">Guy Hawkins</h4>
+                                    <span class="text-[#A8AEB7]">|</span>
+                                    <a href="#"
+                                        class="inline-block text-secondary text-[14px] font-Poppins font-medium leading-5 bg-[#00745526] rounded-2xl py-1.5 px-2.25 duration-250 hover:bg-[#fa8e0026] hover:text-primary">Vetted
+                                        Pro</a>
+                                </div>
+
+                                <span class="flex items-center gap-x-0.5">
+                                    <i class="fa-solid fa-star text-primary text-[14px]"></i>
+                                    <p class="to-txp text-[14px] font-Poppins font-medium leading-5">4.0 <span
+                                            class="text-[#414E62] font-normal">(212)</span></p>
+                                </span>
+
+                                <h3 class="to-txp text-base font-Poppins font-normal leading-6">Graphic & UI UX Designer
+                                </h3>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-x-2.5 gap-y-3">
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Figma</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Mobile
+                                App</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Branding</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Sales
+                                Copy</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Adobe
+                                Photoshop</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Flyer
+                                template</a>
+
+                            <span class="text-txp text-[14px] font-medium font-inter leading-5 py-1.5">+1</span>
+                        </div>
+
+                        <div class="flex gap-x-19.25">
+                            <div class="w-34.5 space-y-1">
+                                <p class="text-txp text-base font-medium font-Poppins leading-6">Location:</p>
+                                <h3 class="txt-[#414E62] text-base font-normal font-Poppins leading-6">Nicosia, Cyprus
+                                </h3>
+                            </div>
+
+                            <div class="w-25.5">
+                                <p class="text-txp text-base font-medium font-Poppins leading-6">Rate:</p>
+                                <p class="txt-[#414E62] text-base font-normal font-Poppins leading-6">$25-&30 / hr</p>
+                            </div>
+                        </div>
+
+                        <a href="#"
+                            class="inline-block px-4.5 py-2.5 rounded-lg bg-secondary border border-secondary text-white font-Poppins text-base font-medium leading-6 duration-250 hover:bg-transparent hover:text-secondary hover:scale-105">View
+                            Profile <i class="fa-solid fa-arrow-right text-base -rotate-45"></i></a>
+                    </div>
+
+                    <div
+                        class="w-106 border border-[#c4c8ce] rounded-xl p-8 space-y-6 duration-250 hover:bg-[rgba(250,142,0,0.03)] hover:scale-105 hover:-translate-y-2.5 shadow-[0px_30px_50px_0px_rgba(0,0,0,0.25)]">
+                        <div class="flex items-center gap-x-3">
+                            <picture>
+                                <img src="assets/SrvsCardProfile6.png" alt="SrvsCardProfile6.png" class="w-20 h-20">
+                            </picture>
+                            <div class="space-y-1.5">
+                                <div class="flex items-center gap-x-4">
+                                    <h4 class="text-txp text-[20px] font-Poppins font-medium leading-7">Eleanor Pena
+                                    </h4>
+                                    <span class="text-[#A8AEB7]">|</span>
+                                    <a href="#"
+                                        class="inline-block text-secondary text-[14px] font-Poppins font-medium leading-5 bg-[#00745526] rounded-2xl py-1.5 px-2.25 duration-250 hover:bg-[#fa8e0026] hover:text-primary">Vetted
+                                        Pro</a>
+                                </div>
+
+                                <span class="flex items-center gap-x-0.5">
+                                    <i class="fa-solid fa-star text-primary text-[14px]"></i>
+                                    <p class="to-txp text-[14px] font-Poppins font-medium leading-5">4.0 <span
+                                            class="text-[#414E62] font-normal">(212)</span></p>
+                                </span>
+
+                                <h3 class="to-txp text-base font-Poppins font-normal leading-6">Custom Modern Brochures
+                                </h3>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-x-2.5 gap-y-3">
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Brochure
+                                Design</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Flyer
+                                Design</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Branding</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Adobe
+                                illustrator</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Flyer
+                                template</a>
+
+                            <span class="text-txp text-[14px] font-medium font-inter leading-5 py-1.5">+3</span>
+                        </div>
+
+                        <div class="flex gap-x-19.25">
+                            <div class="w-34.5 space-y-1">
+                                <p class="text-txp text-base font-medium font-Poppins leading-6">Location:</p>
+                                <h3 class="txt-[#414E62] text-base font-normal font-Poppins leading-6">Nicosia, Cyprus
+                                </h3>
+                            </div>
+
+                            <div class="w-25.5">
+                                <p class="text-txp text-base font-medium font-Poppins leading-6">Rate:</p>
+                                <p class="txt-[#414E62] text-base font-normal font-Poppins leading-6">$25-&30 / hr</p>
+                            </div>
+                        </div>
+
+                        <a href="#"
+                            class="inline-block px-4.5 py-2.5 rounded-lg bg-secondary border border-secondary text-white font-Poppins text-base font-medium leading-6 duration-250 hover:bg-transparent hover:text-secondary hover:scale-105">View
+                            Profile <i class="fa-solid fa-arrow-right text-base -rotate-45"></i></a>
+                    </div>
+
+                    <div
+                        class="w-106 border border-[#c4c8ce] rounded-xl p-8 space-y-6 duration-250 hover:bg-[rgba(250,142,0,0.03)] hover:scale-105 hover:-translate-y-2.5 shadow-[0px_30px_50px_0px_rgba(0,0,0,0.25)]">
+                        <div class="flex items-center gap-x-3">
+                            <picture>
+                                <img src="assets/profile-img-4.png" alt="profile-img-4.png" class="w-20 h-20">
+                            </picture>
+                            <div class="space-y-1.5">
+                                <div class="flex items-center gap-x-4">
+                                    <h4 class="text-txp text-[20px] font-Poppins font-medium leading-7">Jacob Jones</h4>
+                                    <span class="text-[#A8AEB7]">|</span>
+                                    <a href="#"
+                                        class="inline-block text-secondary text-[14px] font-Poppins font-medium leading-5 bg-[#00745526] rounded-2xl py-1.5 px-2.25 duration-250 hover:bg-[#fa8e0026] hover:text-primary">Vetted
+                                        Pro</a>
+                                </div>
+
+                                <span class="flex items-center gap-x-0.5">
+                                    <i class="fa-solid fa-star text-primary text-[14px]"></i>
+                                    <p class="to-txp text-[14px] font-Poppins font-medium leading-5">4.0 <span
+                                            class="text-[#414E62] font-normal">(212)</span></p>
+                                </span>
+
+                                <h3 class="to-txp text-base font-Poppins font-normal leading-6">Digital Marketer
+                                </h3>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-x-2.5 gap-y-3">
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">SEO</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Email
+                                Marketing</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Branding</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Business</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Company
+                                profile</a>
+
+                            <a href="#"
+                                class="inline-block py-1.5 px-2 bg-[#ecedef] rounded-lg text-txs text-[14px] font-inter font-normal leading-5 duration-250 hover:text-secondary hover:bg-[#00745526]">Flyer
+                                template</a>
+
+                            <span class="text-txp text-[14px] font-medium font-inter leading-5 py-1.5">+4</span>
+                        </div>
+
+                        <div class="flex gap-x-19.25">
+                            <div class="w-34.5 space-y-1">
+                                <p class="text-txp text-base font-medium font-Poppins leading-6">Location:</p>
+                                <h3 class="txt-[#414E62] text-base font-normal font-Poppins leading-6">Nicosia, Cyprus
+                                </h3>
+                            </div>
+
+                            <div class="w-25.5">
+                                <p class="text-txp text-base font-medium font-Poppins leading-6">Rate:</p>
+                                <p class="txt-[#414E62] text-base font-normal font-Poppins leading-6">$25-&30 / hr</p>
+                            </div>
+                        </div>
+
+                        <a href="#"
+                            class="inline-block px-4.5 py-2.5 rounded-lg bg-secondary border border-secondary text-white font-Poppins text-base font-medium leading-6 duration-250 hover:bg-transparent hover:text-secondary hover:scale-105">View
+                            Profile <i class="fa-solid fa-arrow-right text-base -rotate-45"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TRF Part End -->
+
+    <!-- CTA Part Start -->
+    <section id="ctaPart" class="pb-30">
+        <div class="max-w-pContainer mx-auto">
+            <div class="bg-linear-to-r from-[rgba(0,116,85,0.15)] to-[rgba(250,142,0,0.15)] py-35 rounded-3xl">
+                <div class="">
+                    <h4 class="text-txp text-[36px] font-semibold font-Poppins leading-11 text-center">Get Started with
+                        Xilancer</h4>
+
+                    <p
+                        class="text-[#414E62] text-base font-Poppins font-normal leading-6 text-center w-150 mx-auto pt-6 pb-8">
+                        Connect with top freelancers or showcase your skills to clients worldwide. Start your journey
+                        today and turn ideas into successful projects.</p>
+
+                    <div class="text-center">
+                        <a href="#"
+                            class="inline-block px-4.5 py-2.5 rounded-lg bg-primary border border-transparent text-white font-Poppins text-base font-medium leading-6 duration-250 hover:bg-transparent hover:text-secondary hover:border-secondary hover:scale-105">Join
+                            Free <i class="fa-solid fa-arrow-right text-base -rotate-45"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CTA Part End -->
+
+    <!-- Footer Part Start -->
+    <section id="footerPart" class="bg-[#040404] pt-30 pb-10.5">
+        <div class="max-w-pContainer mx-auto">
+            <div class="flex justify-between pb-31.5">
+                <div class="space-y-8">
+                    <p class="text-white text-[24px] font-Poppins font-medium leading-8">About</p>
+                    <div class="links flex flex-col gap-y-4">
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">About
+                            US</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Become
+                            Seller</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Find
+                            Job</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Pricing</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Service</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Terms
+                            of Service</a>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <p class="text-white text-[24px] font-Poppins font-medium leading-8">Categories</p>
+                    <div class="links flex flex-col gap-y-4">
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Design
+                            & Creative</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Programming</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Data</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Development
+                            & IT</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Writing
+                            & Translation</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Finance
+                            & Accounting</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Digital
+                            Marketing</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Business</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Photography</a>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <p class="text-white text-[24px] font-Poppins font-medium leading-8">Support</p>
+                    <div class="links flex flex-col gap-y-4">
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Privacy
+                            Policy</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Terms
+                            & condition</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Help
+                            & Support</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Contact
+                            Us</a>
+                        <a href="#"
+                            class="text-[#C4C8CE] text-[18px] font-normal font-Poppins leading-6.75 duration-250 hover:text-primary">Documentation</a>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <p class="text-white text-[24px] font-Poppins font-medium leading-8">Subscribe</p>
+                    <div class="links flex flex-col gap-y-4">
+                        <p class="text-white text-base font-normal font-Poppins leading-6 w-83.5">Receive Xilancer news,
+                            updates,exclusive discounts and early access.</p>
+
+                        <form action="#" method="post">
+                            <div class="flex bg-txp rounded-lg w-88.25 justify-between items-center">
+                                <input type="email" placeholder="your email address"
+                                    class="text-[#C4C8CE] p-4 outline-none w-[90%]">
+                                <div
+                                    class="p-3.5 bg-[#ecedef] rounded-[10px] mr-0.5 duration-350 hover:text-primary hover:bg-primary">
+                                    <i class="fa-regular fa-paper-plane text-txp"></i>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <span>
+                <div class="hr h-px bg-[#414e62]"></div>
+                <div class="flex justify-between items-center pt-10.5">
+                    <picture>
+                        <img src="assets/Logo2.svg" alt="Logo2.svg">
+                    </picture>
+
+                    <p class="text-white text-base font-Poppins font-normal leading-4">© 2025 All right reserved by xgenious</p>
+
+                    <div class="flex justify-between items-center gap-x-3">
+                        <a href="#" class="inline-block p-1 bg-white rounded-sm"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="inline-block p-1 bg-white rounded-sm"><i class="fa-brands fa-dribbble"></i></a>
+                        <a href="#" class="inline-block p-1 bg-white rounded-sm"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="inline-block p-1 bg-white rounded-sm"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </span>
+        </div>
+    </section>
+    <!-- Footer Part End -->
 </body>
 
 </html>
